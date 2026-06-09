@@ -1,0 +1,27 @@
+﻿@using ResturantPL.ViewModel.Category
+@model CategoryCreateVM
+
+<h2>Create Category</h2>
+
+<form asp-action="CreateCategory" method="post" enctype="multipart/form-data">
+    <table class="table" id="itemsTable">
+        <thead>
+            <tr>
+                <th style="width: 150px;">Name</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>
+                    <label asp-for="Name" />
+                    <input asp-for="Name" class="form-control" />
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <hr />
+    <div class="mt-3">
+        <button type="submit" class="btn btn-primary">Add Cateogry</button>
+        <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+    </div>
+</form>

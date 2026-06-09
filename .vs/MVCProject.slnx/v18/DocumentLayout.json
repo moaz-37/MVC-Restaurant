@@ -1,0 +1,247 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Moaz Sameh\\source\\repos\\MVCProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB19F4E-81C2-EE61-65B9-F3AE2A97A0EF}|ResturantBL\\ResturantBL.csproj|c:\\users\\moaz sameh\\source\\repos\\mvcproject\\resturantbl\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AB19F4E-81C2-EE61-65B9-F3AE2A97A0EF}|ResturantBL\\ResturantBL.csproj|solutionrelative:resturantbl\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97CAFA54-FC99-A6FB-E251-7424B05BAB9C}|ResturantDAL\\ResturantDAL.csproj|c:\\users\\moaz sameh\\source\\repos\\mvcproject\\resturantdal\\repositories\\orderrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97CAFA54-FC99-A6FB-E251-7424B05BAB9C}|ResturantDAL\\ResturantDAL.csproj|solutionrelative:resturantdal\\repositories\\orderrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97CAFA54-FC99-A6FB-E251-7424B05BAB9C}|ResturantDAL\\ResturantDAL.csproj|c:\\users\\moaz sameh\\source\\repos\\mvcproject\\resturantdal\\repositories\\genericrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97CAFA54-FC99-A6FB-E251-7424B05BAB9C}|ResturantDAL\\ResturantDAL.csproj|solutionrelative:resturantdal\\repositories\\genericrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97CAFA54-FC99-A6FB-E251-7424B05BAB9C}|ResturantDAL\\ResturantDAL.csproj|c:\\users\\moaz sameh\\source\\repos\\mvcproject\\resturantdal\\interfaces\\icartrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97CAFA54-FC99-A6FB-E251-7424B05BAB9C}|ResturantDAL\\ResturantDAL.csproj|solutionrelative:resturantdal\\interfaces\\icartrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97CAFA54-FC99-A6FB-E251-7424B05BAB9C}|ResturantDAL\\ResturantDAL.csproj|c:\\users\\moaz sameh\\source\\repos\\mvcproject\\resturantdal\\interfaces\\igenericrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97CAFA54-FC99-A6FB-E251-7424B05BAB9C}|ResturantDAL\\ResturantDAL.csproj|solutionrelative:resturantdal\\interfaces\\igenericrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97CAFA54-FC99-A6FB-E251-7424B05BAB9C}|ResturantDAL\\ResturantDAL.csproj|c:\\users\\moaz sameh\\source\\repos\\mvcproject\\resturantdal\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97CAFA54-FC99-A6FB-E251-7424B05BAB9C}|ResturantDAL\\ResturantDAL.csproj|solutionrelative:resturantdal\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97CAFA54-FC99-A6FB-E251-7424B05BAB9C}|ResturantDAL\\ResturantDAL.csproj|c:\\users\\moaz sameh\\source\\repos\\mvcproject\\resturantdal\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97CAFA54-FC99-A6FB-E251-7424B05BAB9C}|ResturantDAL\\ResturantDAL.csproj|solutionrelative:resturantdal\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97CAFA54-FC99-A6FB-E251-7424B05BAB9C}|ResturantDAL\\ResturantDAL.csproj|c:\\users\\moaz sameh\\source\\repos\\mvcproject\\resturantdal\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97CAFA54-FC99-A6FB-E251-7424B05BAB9C}|ResturantDAL\\ResturantDAL.csproj|solutionrelative:resturantdal\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97CAFA54-FC99-A6FB-E251-7424B05BAB9C}|ResturantDAL\\ResturantDAL.csproj|c:\\users\\moaz sameh\\source\\repos\\mvcproject\\resturantdal\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97CAFA54-FC99-A6FB-E251-7424B05BAB9C}|ResturantDAL\\ResturantDAL.csproj|solutionrelative:resturantdal\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97CAFA54-FC99-A6FB-E251-7424B05BAB9C}|ResturantDAL\\ResturantDAL.csproj|c:\\users\\moaz sameh\\source\\repos\\mvcproject\\resturantdal\\entities\\cartproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97CAFA54-FC99-A6FB-E251-7424B05BAB9C}|ResturantDAL\\ResturantDAL.csproj|solutionrelative:resturantdal\\entities\\cartproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97CAFA54-FC99-A6FB-E251-7424B05BAB9C}|ResturantDAL\\ResturantDAL.csproj|c:\\users\\moaz sameh\\source\\repos\\mvcproject\\resturantdal\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97CAFA54-FC99-A6FB-E251-7424B05BAB9C}|ResturantDAL\\ResturantDAL.csproj|solutionrelative:resturantdal\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97CAFA54-FC99-A6FB-E251-7424B05BAB9C}|ResturantDAL\\ResturantDAL.csproj|c:\\users\\moaz sameh\\source\\repos\\mvcproject\\resturantdal\\entities\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97CAFA54-FC99-A6FB-E251-7424B05BAB9C}|ResturantDAL\\ResturantDAL.csproj|solutionrelative:resturantdal\\entities\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97CAFA54-FC99-A6FB-E251-7424B05BAB9C}|ResturantDAL\\ResturantDAL.csproj|c:\\users\\moaz sameh\\source\\repos\\mvcproject\\resturantdal\\context\\appcontextdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97CAFA54-FC99-A6FB-E251-7424B05BAB9C}|ResturantDAL\\ResturantDAL.csproj|solutionrelative:resturantdal\\context\\appcontextdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 315,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\Moaz Sameh\\source\\repos\\MVCProject\\ResturantBL\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "ResturantBL\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\Moaz Sameh\\source\\repos\\MVCProject\\ResturantBL\\Services\\ProductService.cs",
+              "RelativeToolTip": "ResturantBL\\Services\\ProductService.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T11:15:23.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Moaz Sameh\\source\\repos\\MVCProject\\ResturantDAL\\Repositories\\OrderRepo.cs",
+              "RelativeDocumentMoniker": "ResturantDAL\\Repositories\\OrderRepo.cs",
+              "ToolTip": "C:\\Users\\Moaz Sameh\\source\\repos\\MVCProject\\ResturantDAL\\Repositories\\OrderRepo.cs",
+              "RelativeToolTip": "ResturantDAL\\Repositories\\OrderRepo.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T11:14:30.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GenericRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Moaz Sameh\\source\\repos\\MVCProject\\ResturantDAL\\Repositories\\GenericRepo.cs",
+              "RelativeDocumentMoniker": "ResturantDAL\\Repositories\\GenericRepo.cs",
+              "ToolTip": "C:\\Users\\Moaz Sameh\\source\\repos\\MVCProject\\ResturantDAL\\Repositories\\GenericRepo.cs",
+              "RelativeToolTip": "ResturantDAL\\Repositories\\GenericRepo.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T11:14:22.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ICartRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Moaz Sameh\\source\\repos\\MVCProject\\ResturantDAL\\Interfaces\\ICartRepo.cs",
+              "RelativeDocumentMoniker": "ResturantDAL\\Interfaces\\ICartRepo.cs",
+              "ToolTip": "C:\\Users\\Moaz Sameh\\source\\repos\\MVCProject\\ResturantDAL\\Interfaces\\ICartRepo.cs",
+              "RelativeToolTip": "ResturantDAL\\Interfaces\\ICartRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T11:14:16.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IGenericRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Moaz Sameh\\source\\repos\\MVCProject\\ResturantDAL\\Interfaces\\IGenericRepo.cs",
+              "RelativeDocumentMoniker": "ResturantDAL\\Interfaces\\IGenericRepo.cs",
+              "ToolTip": "C:\\Users\\Moaz Sameh\\source\\repos\\MVCProject\\ResturantDAL\\Interfaces\\IGenericRepo.cs",
+              "RelativeToolTip": "ResturantDAL\\Interfaces\\IGenericRepo.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T11:14:04.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Moaz Sameh\\source\\repos\\MVCProject\\ResturantDAL\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "ResturantDAL\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\Moaz Sameh\\source\\repos\\MVCProject\\ResturantDAL\\Entities\\User.cs",
+              "RelativeToolTip": "ResturantDAL\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T11:13:53.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\Moaz Sameh\\source\\repos\\MVCProject\\ResturantDAL\\Entities\\Role.cs",
+              "RelativeDocumentMoniker": "ResturantDAL\\Entities\\Role.cs",
+              "ToolTip": "C:\\Users\\Moaz Sameh\\source\\repos\\MVCProject\\ResturantDAL\\Entities\\Role.cs",
+              "RelativeToolTip": "ResturantDAL\\Entities\\Role.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T11:13:50.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\Moaz Sameh\\source\\repos\\MVCProject\\ResturantDAL\\Entities\\Order.cs",
+              "RelativeDocumentMoniker": "ResturantDAL\\Entities\\Order.cs",
+              "ToolTip": "C:\\Users\\Moaz Sameh\\source\\repos\\MVCProject\\ResturantDAL\\Entities\\Order.cs",
+              "RelativeToolTip": "ResturantDAL\\Entities\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T11:13:49.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\Moaz Sameh\\source\\repos\\MVCProject\\ResturantDAL\\Entities\\Category.cs",
+              "RelativeDocumentMoniker": "ResturantDAL\\Entities\\Category.cs",
+              "ToolTip": "C:\\Users\\Moaz Sameh\\source\\repos\\MVCProject\\ResturantDAL\\Entities\\Category.cs",
+              "RelativeToolTip": "ResturantDAL\\Entities\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T11:13:47.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CartProduct.cs",
+              "DocumentMoniker": "C:\\Users\\Moaz Sameh\\source\\repos\\MVCProject\\ResturantDAL\\Entities\\CartProduct.cs",
+              "RelativeDocumentMoniker": "ResturantDAL\\Entities\\CartProduct.cs",
+              "ToolTip": "C:\\Users\\Moaz Sameh\\source\\repos\\MVCProject\\ResturantDAL\\Entities\\CartProduct.cs",
+              "RelativeToolTip": "ResturantDAL\\Entities\\CartProduct.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T11:13:44.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Moaz Sameh\\source\\repos\\MVCProject\\ResturantDAL\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "ResturantDAL\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\Moaz Sameh\\source\\repos\\MVCProject\\ResturantDAL\\Entities\\Product.cs",
+              "RelativeToolTip": "ResturantDAL\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T11:13:41.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "C:\\Users\\Moaz Sameh\\source\\repos\\MVCProject\\ResturantDAL\\Entities\\Cart.cs",
+              "RelativeDocumentMoniker": "ResturantDAL\\Entities\\Cart.cs",
+              "ToolTip": "C:\\Users\\Moaz Sameh\\source\\repos\\MVCProject\\ResturantDAL\\Entities\\Cart.cs",
+              "RelativeToolTip": "ResturantDAL\\Entities\\Cart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T11:13:37.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AppContextDb.cs",
+              "DocumentMoniker": "C:\\Users\\Moaz Sameh\\source\\repos\\MVCProject\\ResturantDAL\\Context\\AppContextDb.cs",
+              "RelativeDocumentMoniker": "ResturantDAL\\Context\\AppContextDb.cs",
+              "ToolTip": "C:\\Users\\Moaz Sameh\\source\\repos\\MVCProject\\ResturantDAL\\Context\\AppContextDb.cs",
+              "RelativeToolTip": "ResturantDAL\\Context\\AppContextDb.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA4wAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T11:13:13.682Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 85,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

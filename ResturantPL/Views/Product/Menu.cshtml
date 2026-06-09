@@ -1,0 +1,42 @@
+﻿@using ResturantPL.ViewModel.Product
+@model List<ProductMenuVM>
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show" role="alert">
+        @TempData["Success"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+}
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger alert-dismissible fade show" role="alert">
+        @TempData["Error"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+}
+<table class="table table-striped mt-3 table-bordered">
+    <thead>
+        <tr>
+            <th scope="col">#</th>
+            <th scope="col">Product</th>
+            <th scope="col">Price</th>
+            <th scope="col">Category</th>
+            <th scope="col">Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach(var item in Model)
+        {
+            <tr class="align-middle">
+                <td><img width="150" height="150" style="object-fit: cover; border-radius:20px;" src=@item.ImageURL /></td>
+                <td>@item.Name</td>
+                <td>@item.Price</td>
+                <td>@item.CategoryName</td>
+                <td>
+                    <a asp-action="AddToCart" asp-route-Id="@item.Id" class="btn btn-primary">Add To Cart</a>
+                </td>
+            </tr>
+        }
+
+    </tbody>
+</table>

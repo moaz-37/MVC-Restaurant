@@ -1,0 +1,34 @@
+C:\Users\Infotech\source\repos\MVCProject\ResturantBL\bin\Debug\net10.0\ResturantBL.deps.json
+C:\Users\Infotech\source\repos\MVCProject\ResturantBL\bin\Debug\net10.0\ResturantBL.runtimeconfig.json
+C:\Users\Infotech\source\repos\MVCProject\ResturantBL\bin\Debug\net10.0\ResturantBL.dll
+C:\Users\Infotech\source\repos\MVCProject\ResturantBL\bin\Debug\net10.0\ResturantBL.pdb
+C:\Users\Infotech\source\repos\MVCProject\ResturantBL\bin\Debug\net10.0\ResturantDAL.dll
+C:\Users\Infotech\source\repos\MVCProject\ResturantBL\bin\Debug\net10.0\ResturantDAL.pdb
+C:\Users\Infotech\source\repos\MVCProject\ResturantBL\obj\Debug\net10.0\ResturantBL.csproj.AssemblyReference.cache
+C:\Users\Infotech\source\repos\MVCProject\ResturantBL\obj\Debug\net10.0\ResturantBL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Infotech\source\repos\MVCProject\ResturantBL\obj\Debug\net10.0\ResturantBL.AssemblyInfoInputs.cache
+C:\Users\Infotech\source\repos\MVCProject\ResturantBL\obj\Debug\net10.0\ResturantBL.AssemblyInfo.cs
+C:\Users\Infotech\source\repos\MVCProject\ResturantBL\obj\Debug\net10.0\ResturantBL.csproj.CoreCompileInputs.cache
+C:\Users\Infotech\source\repos\MVCProject\ResturantBL\obj\Debug\net10.0\Resturan.5FC18614.Up2Date
+C:\Users\Infotech\source\repos\MVCProject\ResturantBL\obj\Debug\net10.0\ResturantBL.dll
+C:\Users\Infotech\source\repos\MVCProject\ResturantBL\obj\Debug\net10.0\refint\ResturantBL.dll
+C:\Users\Infotech\source\repos\MVCProject\ResturantBL\obj\Debug\net10.0\ResturantBL.pdb
+C:\Users\Infotech\source\repos\MVCProject\ResturantBL\obj\Debug\net10.0\ResturantBL.genruntimeconfig.cache
+C:\Users\Infotech\source\repos\MVCProject\ResturantBL\obj\Debug\net10.0\ref\ResturantBL.dll
+C:\Users\Moaz Sameh\source\repos\MVCProject\ResturantBL\obj\Debug\net10.0\ResturantBL.dll
+C:\Users\Moaz Sameh\source\repos\MVCProject\ResturantBL\obj\Debug\net10.0\refint\ResturantBL.dll
+C:\Users\Moaz Sameh\source\repos\MVCProject\ResturantBL\obj\Debug\net10.0\ResturantBL.pdb
+C:\Users\Moaz Sameh\source\repos\MVCProject\ResturantBL\bin\Debug\net10.0\ResturantBL.deps.json
+C:\Users\Moaz Sameh\source\repos\MVCProject\ResturantBL\bin\Debug\net10.0\ResturantBL.runtimeconfig.json
+C:\Users\Moaz Sameh\source\repos\MVCProject\ResturantBL\bin\Debug\net10.0\ResturantBL.dll
+C:\Users\Moaz Sameh\source\repos\MVCProject\ResturantBL\bin\Debug\net10.0\ResturantBL.pdb
+C:\Users\Moaz Sameh\source\repos\MVCProject\ResturantBL\bin\Debug\net10.0\ResturantDAL.dll
+C:\Users\Moaz Sameh\source\repos\MVCProject\ResturantBL\bin\Debug\net10.0\ResturantDAL.pdb
+C:\Users\Moaz Sameh\source\repos\MVCProject\ResturantBL\obj\Debug\net10.0\ResturantBL.csproj.AssemblyReference.cache
+C:\Users\Moaz Sameh\source\repos\MVCProject\ResturantBL\obj\Debug\net10.0\ResturantBL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Moaz Sameh\source\repos\MVCProject\ResturantBL\obj\Debug\net10.0\ResturantBL.AssemblyInfoInputs.cache
+C:\Users\Moaz Sameh\source\repos\MVCProject\ResturantBL\obj\Debug\net10.0\ResturantBL.AssemblyInfo.cs
+C:\Users\Moaz Sameh\source\repos\MVCProject\ResturantBL\obj\Debug\net10.0\ResturantBL.csproj.CoreCompileInputs.cache
+C:\Users\Moaz Sameh\source\repos\MVCProject\ResturantBL\obj\Debug\net10.0\Resturan.5FC18614.Up2Date
+C:\Users\Moaz Sameh\source\repos\MVCProject\ResturantBL\obj\Debug\net10.0\ResturantBL.genruntimeconfig.cache
+C:\Users\Moaz Sameh\source\repos\MVCProject\ResturantBL\obj\Debug\net10.0\ref\ResturantBL.dll

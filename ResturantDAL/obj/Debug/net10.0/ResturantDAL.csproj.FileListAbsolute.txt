@@ -1,0 +1,28 @@
+C:\Users\Infotech\source\repos\MVCProject\ResturantDAL\bin\Debug\net10.0\ResturantDAL.deps.json
+C:\Users\Infotech\source\repos\MVCProject\ResturantDAL\bin\Debug\net10.0\ResturantDAL.runtimeconfig.json
+C:\Users\Infotech\source\repos\MVCProject\ResturantDAL\bin\Debug\net10.0\ResturantDAL.dll
+C:\Users\Infotech\source\repos\MVCProject\ResturantDAL\bin\Debug\net10.0\ResturantDAL.pdb
+C:\Users\Infotech\source\repos\MVCProject\ResturantDAL\obj\Debug\net10.0\ResturantDAL.csproj.AssemblyReference.cache
+C:\Users\Infotech\source\repos\MVCProject\ResturantDAL\obj\Debug\net10.0\ResturantDAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Infotech\source\repos\MVCProject\ResturantDAL\obj\Debug\net10.0\ResturantDAL.AssemblyInfoInputs.cache
+C:\Users\Infotech\source\repos\MVCProject\ResturantDAL\obj\Debug\net10.0\ResturantDAL.AssemblyInfo.cs
+C:\Users\Infotech\source\repos\MVCProject\ResturantDAL\obj\Debug\net10.0\ResturantDAL.csproj.CoreCompileInputs.cache
+C:\Users\Infotech\source\repos\MVCProject\ResturantDAL\obj\Debug\net10.0\ResturantDAL.dll
+C:\Users\Infotech\source\repos\MVCProject\ResturantDAL\obj\Debug\net10.0\refint\ResturantDAL.dll
+C:\Users\Infotech\source\repos\MVCProject\ResturantDAL\obj\Debug\net10.0\ResturantDAL.pdb
+C:\Users\Infotech\source\repos\MVCProject\ResturantDAL\obj\Debug\net10.0\ResturantDAL.genruntimeconfig.cache
+C:\Users\Infotech\source\repos\MVCProject\ResturantDAL\obj\Debug\net10.0\ref\ResturantDAL.dll
+C:\Users\Moaz Sameh\source\repos\MVCProject\ResturantDAL\obj\Debug\net10.0\ResturantDAL.dll
+C:\Users\Moaz Sameh\source\repos\MVCProject\ResturantDAL\obj\Debug\net10.0\refint\ResturantDAL.dll
+C:\Users\Moaz Sameh\source\repos\MVCProject\ResturantDAL\obj\Debug\net10.0\ResturantDAL.pdb
+C:\Users\Moaz Sameh\source\repos\MVCProject\ResturantDAL\bin\Debug\net10.0\ResturantDAL.deps.json
+C:\Users\Moaz Sameh\source\repos\MVCProject\ResturantDAL\bin\Debug\net10.0\ResturantDAL.runtimeconfig.json
+C:\Users\Moaz Sameh\source\repos\MVCProject\ResturantDAL\bin\Debug\net10.0\ResturantDAL.dll
+C:\Users\Moaz Sameh\source\repos\MVCProject\ResturantDAL\bin\Debug\net10.0\ResturantDAL.pdb
+C:\Users\Moaz Sameh\source\repos\MVCProject\ResturantDAL\obj\Debug\net10.0\ResturantDAL.csproj.AssemblyReference.cache
+C:\Users\Moaz Sameh\source\repos\MVCProject\ResturantDAL\obj\Debug\net10.0\ResturantDAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Moaz Sameh\source\repos\MVCProject\ResturantDAL\obj\Debug\net10.0\ResturantDAL.AssemblyInfoInputs.cache
+C:\Users\Moaz Sameh\source\repos\MVCProject\ResturantDAL\obj\Debug\net10.0\ResturantDAL.AssemblyInfo.cs
+C:\Users\Moaz Sameh\source\repos\MVCProject\ResturantDAL\obj\Debug\net10.0\ResturantDAL.csproj.CoreCompileInputs.cache
+C:\Users\Moaz Sameh\source\repos\MVCProject\ResturantDAL\obj\Debug\net10.0\ResturantDAL.genruntimeconfig.cache
+C:\Users\Moaz Sameh\source\repos\MVCProject\ResturantDAL\obj\Debug\net10.0\ref\ResturantDAL.dll

@@ -1,0 +1,36 @@
+﻿@using ResturantPL.ViewModel.Product
+@model List<ProductVM>
+
+<div class="text-center">
+    <a asp-action="Create" class="btn btn-primary">Create New Product</a>
+</div>
+
+<table class="table table-striped mt-3 table-bordered">
+    <thead>
+        <tr>
+            <th scope="col">#</th>
+            <th scope="col">Product</th>
+            <th scope="col">Price</th>
+            <th scope="col">Category Name</th>
+            <th scope="col">Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr class="align-middle">
+                <td><img width="150" height="150" style="object-fit: cover; border-radius:20px;" src=@item.ImageURL /></td>
+                <td>@item.Name</td>
+                <td>@item.Price</td>
+                <td>@item.Category.Name</td>
+
+                <td>
+                    <a asp-action="Edit" asp-route-Id="@item.Id" class="btn btn-outline-secondary">Edit Product</a>
+                </td>
+                <td>
+                    <a asp-action="Delete" asp-route-Id="@item.Id" class="btn btn-danger">Delete Product</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

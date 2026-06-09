@@ -1,0 +1,43 @@
+﻿@using ResturantPL.ViewModel.Product
+@model ProductCreateVM
+
+<h2>Create Product</h2>
+
+<form asp-action="CreateProduct" method="post" enctype="multipart/form-data">
+    <h4>ProductItems</h4>
+    <table class="table" id="itemsTable">
+        <thead>
+            <tr>
+                <th style="width: 150px;">Name</th>
+                <th style="width: 100px;">Price</th>
+                <th style="width: 100px;">Category</th>
+                <th style="width: 100px;">Image</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>
+                    <label asp-for="Name" />
+                    <input asp-for="Name" class="form-control" />
+                </td>
+                <td>
+                    <label asp-for="Price" />
+                    <input asp-for="Price" class="form-control" />
+                </td>
+                <td>
+                    <select asp-for="CategoryId" asp-items="@(new SelectList(Model.Categories, "Id", "Name"))" class="form-select"></select>
+                </td>
+                <td>
+                    <label asp-for="ImageFile" />
+                    <input asp-for="ImageFile" type="file" class="form-control" accept="image/*" />
+                </td>
+
+            </tr>
+        </tbody>
+    </table>
+    <hr />
+    <div class="mt-3">
+        <button type="submit" class="btn btn-primary">Add Product</button>
+        <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+    </div>
+</form>

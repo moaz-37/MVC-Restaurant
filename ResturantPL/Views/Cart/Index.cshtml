@@ -1,0 +1,41 @@
+﻿@using ResturantPL.ViewModel.Cart
+@model CartVM
+
+<div asp-validation-summary="All" class="text-danger"></div>
+
+
+@if (Model.Items.Count != 0)
+{
+    <table class="table table-striped table-bordered">
+        <thead>
+            <tr>
+                <th scope="col">Product</th>
+                <th scope="col">Quantity</th>
+                <th scope="col">Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model.Items)
+            {
+                <tr>
+                    <th scope="row">@item.Product.Name</th>
+                    <td>
+                        @item.Quantity
+                        <a asp-action="RemoveOnce" asp-route-productId="@item.Product.Id" class="btn btn-outline-danger">-</a>
+                    </td>
+                    <td>
+                        <a asp-action="RemoveFromCart" asp-route-productId="@item.Product.Id" class="btn btn-danger">Remove from Cart</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+    <a asp-action="ClearCart" asp-route-cartId="@Model.Id" class="btn btn-danger align-middle">Clear Cart</a>
+    <a asp-action="PlaceOrder" asp-controller="Cart" asp-route-cartId="@Model.Id" class="btn btn-warning align-middle">Place Order</a>
+}
+else
+{
+    <div class="alert alert-danger mt-3 text-center" role="alert">
+        The Cart is empty!
+    </div>
+}

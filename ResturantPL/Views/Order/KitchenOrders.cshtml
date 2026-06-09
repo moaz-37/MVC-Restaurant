@@ -1,0 +1,44 @@
+﻿@using ResturantPL.ViewModel.Order
+@model List<OrderVM>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th scope="col">Id</th>
+            <th scope="col">Products</th>
+            <th scope="col">Price</th>
+            <th scope="col">Status</th>
+            <th scope="col">Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr class="align-middle">
+                <th>@item.id</th>
+                <td>
+                    @foreach (var product in item.items)
+                    {
+                        @product.Product.Name
+                        <span>X</span>
+                        @product.Quantity
+                        <span>X</span>
+                        @product.Price
+                        <br />
+                    }
+                </td>
+                <td>
+                    @item.totalPrice
+                </td>
+                <td>
+                    @item.status
+                </td>
+                <td>
+                    @if(!item.CanBeReordered){
+                     <a asp-action="ChangeOrderStatus" asp-route-orderId="@item.id" class="btn btn-warning">Change Order Status</a>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
